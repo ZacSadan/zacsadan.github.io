@@ -18,7 +18,7 @@ sections:
         year: 2026
         status: To be submitted
         theme: reliable-ai
-      - title: "Can TLS fingerprints detect HTTPS interception? A controlled evaluation in 2026"
+      - title: "Is your post-quantum TLS still post-quantum? HTTPS interceptors, VPNs and relays in 2026"
         year: 2026
         status: In preparation
         theme: detection
