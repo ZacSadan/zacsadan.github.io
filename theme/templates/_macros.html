@@ -17,7 +17,7 @@
 <li class="pub">
   {% if show_year %}<span class="pub__year">{{ item.year }}</span>{% endif %}
   <div class="pub__body">
-    <p class="pub__title">{{ item.title }}</p>
+    <p class="pub__title">{% if item.struck %}<s>{{ item.title }}</s>{% else %}{{ item.title }}{% endif %}</p>
     {% if item.authors %}<p class="pub__authors">{{ authors(item.authors, me) }}</p>{% endif %}
     {% if item.venue or item.details %}
     <p class="pub__venue">{% if item.venue %}<em>{{ item.venue }}</em>{% endif %}{% if item.details %}{{ ", " if item.venue }}{{ item.details }}{% endif %}</p>

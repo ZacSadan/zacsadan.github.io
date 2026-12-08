@@ -10,15 +10,16 @@ sections:
     title: Working papers (2026)
     intro: Ongoing research projects
     items:
+      - title: "One Crosswalk Cannot Serve Them All: Cost-Sensitive Migration of IAB Content Taxonomy Rules for Targeting, Pre-Bid and Post-Bid Avoidance"
+        year: 2026
+        status: Submitted
+        theme: reliable-ai
       - title: "What the user sees, at what cost: efficient and in-browser LLMs for content and brand-safety classification"
         year: 2026
         status: To be submitted
         theme: reliable-ai
-      - title: "One Crosswalk Cannot Serve Them All: Cost-Sensitive Migration of IAB Content Taxonomy Rules for Targeting, Pre-Bid and Post-Bid Avoidance"
-        year: 2026
-        status: To be submitted
-        theme: reliable-ai
       - title: "Cost-Optimal LLM Routing for Multimodal Brand-Safety Detection at Web Scale"
+        struck: true          # shown with a line through the title
         year: 2026
         status: In preparation
         theme: reliable-ai
