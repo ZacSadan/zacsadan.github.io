@@ -14,7 +14,7 @@ sections:
         year: 2026
         status: Submitted
         theme: reliable-ai
-      - title: "What the user sees, at what cost: efficient and in-browser LLMs for content and brand-safety classification"
+      - title: "InViewIQ: Classifying What the Reader Sees for Real-Time Contextual Advertising"
         year: 2026
         status: To be submitted
         theme: reliable-ai
