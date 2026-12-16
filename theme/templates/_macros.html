@@ -14,7 +14,7 @@
 {%- endmacro %}
 
 {% macro pub(item, me, ui, show_year=true) %}
-<li class="pub">
+<li class="pub{% if item.status == "In preparation" %} pub--prep{% endif %}">
   {% if show_year %}<span class="pub__year">{{ item.year }}</span>{% endif %}
   <div class="pub__body">
     <p class="pub__title">{% if item.struck %}<s>{{ item.title }}</s>{% else %}{{ item.title }}{% endif %}</p>
