@@ -15,17 +15,30 @@ sections:
         status: Submitted
         theme: reliable-ai
       - title: "InViewIQ: Classifying What the Reader Sees for Real-Time Contextual Advertising"
+        details: "using 10 LLM and NLP classifiers"
         year: 2026
-        status: To be submitted
+        status: Done. To be submitted.
         theme: reliable-ai
+      - title: "Collateral by Design: Privacy-Relay Egress Addresses in Public IP Blocklists"
+        year: 2026
+        status: Done. To be submitted.
+        theme: detection
+      - title: "Blame the Path: How TCP Fingerprint Checks Mistake Ordinary Networks for VPNs"
+        year: 2026
+        status: Done. To be submitted.
+        theme: detection
+      - title: "Ad crawlers caught by AI-crawler blocking"
+        year: 2026
+        status: In preparation
+        theme: measurement
+      - title: "AI agents as ad audience"
+        year: 2026
+        status: In preparation
+        theme: detection
       - title: "Is your post-quantum TLS still post-quantum? HTTPS interceptors, VPNs and relays in 2026"
         year: 2026
         status: In preparation
         theme: detection
-      - title: "What do passive browser microbenchmarks measure? A known-device study and an audit of public code"
-        year: 2026
-        status: In preparation
-        theme: measurement
       - title: "Cost-Optimal LLM Routing for Multimodal Brand-Safety Detection at Web Scale"
         year: 2026
         status: In preparation
